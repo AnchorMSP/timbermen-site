@@ -7,6 +7,7 @@ import Plan from "@/components/plan";
 import Projects from "@/components/projects";
 import Testimonials from "@/components/testimonials";
 import Contact from "@/components/contact";
+import { FAQ, FAQSchema } from "./faq";
 import Footer from "@/components/footer";
 import Navbar from "@/components/navbar";
 // import SideTreeChop from "@/components/SideTreeChop"; // Commented out - tree animation removed but keeping code for future use
@@ -32,6 +33,8 @@ export default function Home() {
       <Plan />
       <Projects />
       <Testimonials />
+      <FAQSchema />
+      <FAQ />
       <Contact />
       <Footer />
     </div>
